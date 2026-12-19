@@ -22,6 +22,7 @@ Windows 系统管理相关的两个桌面工具，均为免安装的可执行程
 
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
+| 开机自启动管理器 v2.0.0（23 语言） | startup-v2.0.0 | [StartupManager_v2.0.0_multilang.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v2.0.0/StartupManager_v2.0.0_multilang.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
 | 开机自启动管理器 v1.1.0 | startup-v1.1.0 | [startup_manager_v1.1.0_slim.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v1.1.0/startup_manager_v1.1.0_slim.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
 
 > 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
@@ -30,7 +31,7 @@ Windows 系统管理相关的两个桌面工具，均为免安装的可执行程
 
 | 文件 | 说明 |
 |---|---|
-| `开机自启动管理器.exe` | Windows 启动项管理器。自动扫描开机启动项，支持手动添加、删除与管理。基于 C# WinForms + .NET 8 开发。 |
+| `开机自启动管理器.exe` | Windows 启动项管理器。自动扫描开机启动项，支持手动添加、删除与管理。基于 C# WinForms + .NET 8 开发，v2.0.0 起支持 23 种 BCP 47 语言/地区变体（含 ar-SA 从右向左布局）。 |
 | `右键菜单管理.exe` | 右键菜单管理工具，用于管理 Windows 文件/文件夹的右键上下文菜单项。基于 Python 3.13 + tkinter + winreg 开发。 |
 
 ## 使用方式
