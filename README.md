@@ -2,6 +2,30 @@
 
 Windows 系统管理相关的两个桌面工具，均为免安装的可执行程序，双击即可运行。
 
+## 最新版下载（按编程语言分类）
+
+下表为本仓库各产品的最新版下载直链。每个发布页都保留了历史版本，点击「发布页」可下载旧版。
+
+### C++（原生 Win32）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 右键菜单管理 C++ v1.0.0 | ctxmenu-cpp-v1.0.0 | [contextmenu_cpp_v1.0.0.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/ctxmenu-cpp-v1.0.0/contextmenu_cpp_v1.0.0.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
+
+### Python（PyInstaller 单文件）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 右键菜单管理 v1.2.0 | ctxmenu-v1.2.0 | [contextmenu_v1.2.0_final.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/ctxmenu-v1.2.0/contextmenu_v1.2.0_final.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
+
+### C# / .NET（WinForms）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 开机自启动管理器 v1.1.0 | startup-v1.1.0 | [startup_manager_v1.1.0_slim.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v1.1.0/startup_manager_v1.1.0_slim.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
+
+> 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
+
 ## 包含的工具
 
 | 文件 | 说明 |
