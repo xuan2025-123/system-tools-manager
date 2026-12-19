@@ -22,7 +22,7 @@ Windows 系统管理相关的两个桌面工具，均为免安装的可执行程
 
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
-| 开机自启动管理器 v2.0.0（23 语言） | startup-v2.0.0 | [StartupManager_v2.0.0_multilang.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v2.0.0/StartupManager_v2.0.0_multilang.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
+| 开机自启动管理器 v2.0.0（23 语言） | startup-v2.0.0 | [StartupManager_v2.0.0_multilang_slim.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v2.0.0/StartupManager_v2.0.0_multilang_slim.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
 | 开机自启动管理器 v1.1.0 | startup-v1.1.0 | [startup_manager_v1.1.0_slim.exe](https://github.com/xuanhhx/system-tools-manager/releases/download/startup-v1.1.0/startup_manager_v1.1.0_slim.exe) | [releases](https://github.com/xuanhhx/system-tools-manager/releases) |
 
 > 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
